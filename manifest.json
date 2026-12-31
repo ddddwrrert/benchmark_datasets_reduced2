@@ -3,8 +3,8 @@
  "date": "2026-12-31",
  "source": "F:\\公司\\benchmark_datasets_reduced",
  "files": 12638,
- "bytes": 13293908203,
- "download_bytes": 4292625183,
+ "bytes": 13293908287,
+ "download_bytes": 4292660109,
  "datasets": 55,
  "routing_selected": 1344,
  "classic_selected": 10238,
@@ -17,30 +17,79 @@
    "bytes": 757487295,
    "parts": [
     {
-     "name": "reduced2__01_tsp_dimacs.tar.zst.001",
-     "size": 268435456,
-     "sha256": "a431c3ea9da996cab231727fd78af99281b5168a29768798a364cc22e566e6e3",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001",
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s01",
+     "size": 33554432,
+     "sha256": "78f1f884544750f9b53e7c1b466e280dd6a1a04572a3710ded1fa52639ed0f33",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s02",
+     "size": 33554432,
+     "sha256": "e55a140a3b7157f6bedaaf259b921eb08fa9514fd05cd70789e46522b26327c1",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s03",
+     "size": 33554432,
+     "sha256": "478f07e7bb5b3d89ce1ce911eeb5e706c81fab17146d9541ff4fcc9c1fe399e3",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s04",
+     "size": 33554432,
+     "sha256": "b801e9af9376b49d364642f24643f20c5fe04b36776d12dabe7827433b9046d5",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s05",
+     "size": 33554432,
+     "sha256": "69c0e7424ec0af01b0ce71f5f35ed1e4a30618eadd9f2e578f71d8e19399de1a",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s06",
+     "size": 33554432,
+     "sha256": "21a8f6c0a015452c9019c505de85dd0718816e2faf92a0d7060a86e436a7eba8",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s07",
+     "size": 33554432,
+     "sha256": "fab8087e479cffd0dd3de15c84772b4b5e40ec9ec7489589afb410c1af0ac9f1",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__01_tsp_dimacs.tar.zst.001.s08",
+     "size": 33554432,
+     "sha256": "7ac01974759af659a8b251329d75d866a6dc9386b9a8bb8fd8760ca69c664b68",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.001.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__01_tsp_dimacs.tar.zst.002.s01",
      "size": 33554432,
-     "sha256": "0c385e5d5bcf9680464b1e331198f6e36b53f55ce42d95c2f520e010aa162329",
+     "sha256": "579212a23c6bbc892904e6c7ebee16872b5e4bc483e793541f74f1ecc38a7221",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.002.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__01_tsp_dimacs.tar.zst.002.s02",
      "size": 33554432,
-     "sha256": "88a86b9678d0e642087a7a1dafe788bf3f0904b942c81312eeb4100982f868c9",
+     "sha256": "692b51a818ac387d25c552a06763ed278327eb4ab6cbddd8ddaaac6f88fcf369",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.002.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__01_tsp_dimacs.tar.zst.002.s03",
-     "size": 27456566,
-     "sha256": "6ddf8d208fa0c920c1b114c0b948d70fe964a105972e71e1ab9f3b0be9636bcc",
+     "size": 27456530,
+     "sha256": "d84789600c7924512b2bc90a7b8f135ed7589271c145c318b4e948788e0676f8",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_dimacs.tar.zst.002.s03",
      "tag": "v2026.12.31"
     }
@@ -54,8 +103,8 @@
    "parts": [
     {
      "name": "reduced2__01_tsp_tsplib.tar.zst",
-     "size": 836015,
-     "sha256": "43ccb59c4575f36bd9e0490e666239f9703f49878e098327a5dd41ad403f8a96",
+     "size": 836128,
+     "sha256": "1a86347bb5aeeec85a4a53b207bacf8cf84c916323e7a1d0245883a9e27a072b",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__01_tsp_tsplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -69,8 +118,8 @@
    "parts": [
     {
      "name": "reduced2__02_cvrp_cvrplib.tar.zst",
-     "size": 9635813,
-     "sha256": "1f9920c6c6f7c8e2888377c3322b57289bc58cf27353c006e45941e221cab96b",
+     "size": 9636164,
+     "sha256": "f934d4a78ab6a334dbe338b0204fa7038f9ecf34330bce59100e87dabf026f4f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__02_cvrp_cvrplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -84,8 +133,8 @@
    "parts": [
     {
      "name": "reduced2__02_cvrp_vrplib.tar.zst",
-     "size": 37250,
-     "sha256": "c4fdd48385515161082490447cbdf300c2ca6924cf4d6c0acd212e77bb4a5530",
+     "size": 37253,
+     "sha256": "e97dbcf8c1a85fda8f488fb9d47cfc59d9a0a1f850a3c4f32fd8c7fe03425a11",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__02_cvrp_vrplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -95,12 +144,12 @@
    "id": "reduced2__03_vrptw_homberger",
    "dataset": "benchmark_datasets_reduced2/03_vrptw_homberger",
    "files": 301,
-   "bytes": 12621488,
+   "bytes": 12621485,
    "parts": [
     {
      "name": "reduced2__03_vrptw_homberger.tar.zst",
-     "size": 1830393,
-     "sha256": "ec848b0f9d4ff943a111d531f2f1c13088bd95dc8ef27e18b43af7b1c5cc2133",
+     "size": 1830782,
+     "sha256": "5ca2a12d53ade61b457801ab61173d43d39cce38c8ef44a94b81cc6f01560283",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__03_vrptw_homberger.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -114,8 +163,8 @@
    "parts": [
     {
      "name": "reduced2__03_vrptw_solomon.tar.zst",
-     "size": 48980,
-     "sha256": "d5cc253aa3b927fb6326313c3b7d80ab35f0f16bbffd1584757f5a1b7c51d494",
+     "size": 48995,
+     "sha256": "0576ff75b568f0b68db01c178ed1fd1e4016cd9eaf4ee5406f243a066c64b84a",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__03_vrptw_solomon.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -129,8 +178,8 @@
    "parts": [
     {
      "name": "reduced2__04_darp_cordeau.tar.zst",
-     "size": 84534,
-     "sha256": "b7d75063bfb3f8828a06b7ea185a576346b2b17afc023f7352b42eb383a1211c",
+     "size": 84585,
+     "sha256": "6e10ef770abd6deb719bd7abf1a97a25c4c3f81f62cdcd0fe397d76059a4c583",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__04_darp_cordeau.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -144,8 +193,8 @@
    "parts": [
     {
      "name": "reduced2__04_pdptw_lilim.tar.zst",
-     "size": 1850762,
-     "sha256": "36b86cbd65da1f247cce725aa1f5755fdb047290ae976c4b052088c1a411f446",
+     "size": 1851275,
+     "sha256": "47a33e1e28c4324b7a6a4b11bef3335b11a71af6553e8221e3ab52a04f951496",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__04_pdptw_lilim.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -159,8 +208,8 @@
    "parts": [
     {
      "name": "reduced2__05_jsp_orlib.tar.zst",
-     "size": 41849,
-     "sha256": "3e0a8da2ef4ee7edc8de67b6a5a21afe18bc7d0a0f8b17a9af066890e044a96a",
+     "size": 42026,
+     "sha256": "c56f23576922cf3576569dfebe60a1d1ce00a29da5ffb2f74a231e996df3e728",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__05_jsp_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -174,8 +223,8 @@
    "parts": [
     {
      "name": "reduced2__05_jsp_taillard.tar.zst",
-     "size": 132631,
-     "sha256": "8cef46d718a3fb87fc579e6ab765c7ffb030345fe8902bb8447cbb1f49602755",
+     "size": 132609,
+     "sha256": "2219c46bfc007880ff6afbef4eb50bba6ec903ce6bd2f8163b2e0ecf2940bca1",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__05_jsp_taillard.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -189,8 +238,8 @@
    "parts": [
     {
      "name": "reduced2__06_fsp_demirkol.tar.zst",
-     "size": 267593,
-     "sha256": "8ec61affe274e7da41c4bbd37b4cb1864ff2cf00849d8450e31cf0ee976021b6",
+     "size": 268034,
+     "sha256": "6cf11c4a3f8d114d18328cbcf6895d9a797d7c2bd61fb25da447bf199985f8d8",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__06_fsp_demirkol.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -204,8 +253,8 @@
    "parts": [
     {
      "name": "reduced2__06_fsp_taillard.tar.zst",
-     "size": 235346,
-     "sha256": "1044f6f552d8ccfcde41688af5a38997a65a4ce7f0a895facd666d5b0f36fb1f",
+     "size": 235237,
+     "sha256": "ac573efdb46c37fccb7f3a283eedcd5d3751dd69aac42a4278c2b8ef3a2b120b",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__06_fsp_taillard.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -219,8 +268,8 @@
    "parts": [
     {
      "name": "reduced2__07_fjsp_brandimarte.tar.zst",
-     "size": 8573,
-     "sha256": "29bd58e3bf357f48e2c283e53dc5b641e882fc8fe6dfe8be7d138d454aa4e6f4",
+     "size": 8581,
+     "sha256": "e26311643b21a0f238157eaf139bb1cbf91be63a9d40fe7bccae559d6cbf6e0d",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__07_fjsp_brandimarte.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -234,8 +283,8 @@
    "parts": [
     {
      "name": "reduced2__07_fjsp_hurink.tar.zst",
-     "size": 154732,
-     "sha256": "9d056c8cffd2d5690650d232509439da6cf0ebf54a578a0a2c1e70d84ce69654",
+     "size": 155117,
+     "sha256": "24365f729fc53e78c4d2d5d4c164d05ef13a57124501f8b5e40a4260786ea7d4",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__07_fjsp_hurink.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -245,12 +294,12 @@
    "id": "reduced2__08_rcpsp_mmlib",
    "dataset": "benchmark_datasets_reduced2/08_rcpsp_mmlib",
    "files": 576,
-   "bytes": 3743211,
+   "bytes": 3743207,
    "parts": [
     {
      "name": "reduced2__08_rcpsp_mmlib.tar.zst",
-     "size": 763986,
-     "sha256": "b6434972b5b88cfd54d36fd32ddedcfe49e4960ad7a15c999bf5a5318a044fa5",
+     "size": 765899,
+     "sha256": "0eb3575c3ece78ab91a67fb7ed8572f5d3e0f9b5e525a7a5cc01ad0c839bac23",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__08_rcpsp_mmlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -260,12 +309,12 @@
    "id": "reduced2__08_rcpsp_psplib",
    "dataset": "benchmark_datasets_reduced2/08_rcpsp_psplib",
    "files": 549,
-   "bytes": 4330769,
+   "bytes": 4330760,
    "parts": [
     {
      "name": "reduced2__08_rcpsp_psplib.tar.zst",
-     "size": 442455,
-     "sha256": "4cc8194607de337d5481900395e2e58435f55371477e34afb1dd75600d0c8a8c",
+     "size": 444199,
+     "sha256": "7409e7d5e11be8e3495664774e45dda1d1e1dd026cab820b17da16ad92b9e965",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__08_rcpsp_psplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -279,8 +328,8 @@
    "parts": [
     {
      "name": "reduced2__09_roster_inrc2.tar.zst",
-     "size": 393787,
-     "sha256": "59770727e282d7b1b64227115946054e2ada9b971be76db7aa9ca01b8f2ac860",
+     "size": 393716,
+     "sha256": "f23136a84ec6e4f6928c9f3da515c63e1bd8b68794ea12f8df4dae947722b365",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__09_roster_inrc2.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -294,8 +343,8 @@
    "parts": [
     {
      "name": "reduced2__09_roster_itc2007.tar.zst",
-     "size": 1018398,
-     "sha256": "8138c4e7c24f43d3748f50a912831d55869ae533874e078908a8ebe7aba36611",
+     "size": 1018404,
+     "sha256": "e10bd9320d9d75b445240fb066f7ed30969403988b619fb19433844edae81f06",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__09_roster_itc2007.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -309,8 +358,8 @@
    "parts": [
     {
      "name": "reduced2__10_bpp_bpplib.tar.zst",
-     "size": 70626,
-     "sha256": "b74f1473c034beb3646b704ded729659f660ceac30c7dbbc90d586a508f1a90a",
+     "size": 71791,
+     "sha256": "c7d245e8450f1e4675954201dd7c737922eec0cb78c34e47729c855ff69a5881",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__10_bpp_bpplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -320,12 +369,12 @@
    "id": "reduced2__11_pack_bpplib2d3d",
    "dataset": "benchmark_datasets_reduced2/11_pack_bpplib2d3d",
    "files": 563,
-   "bytes": 3969380,
+   "bytes": 3969374,
    "parts": [
     {
      "name": "reduced2__11_pack_bpplib2d3d.tar.zst",
-     "size": 454703,
-     "sha256": "78b3239a60f51edcb2529ae98148fbb98bdea574427179fd60a8142e9989f2c3",
+     "size": 455766,
+     "sha256": "3efa7764bad4b06d0ee7f6bc0002b9a4cde1cd4f8cf3635378cec4dedfb7b464",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__11_pack_bpplib2d3d.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -335,12 +384,12 @@
    "id": "reduced2__11_pack_orlib",
    "dataset": "benchmark_datasets_reduced2/11_pack_orlib",
    "files": 540,
-   "bytes": 657680,
+   "bytes": 657669,
    "parts": [
     {
      "name": "reduced2__11_pack_orlib.tar.zst",
-     "size": 108793,
-     "sha256": "17749669219a6a7568d8fe5620e5a2a8bbae498a8d8a663eaf6749bf3aa71925",
+     "size": 109609,
+     "sha256": "679c866a15d9b8709de7400912a5abc1ec712f3d438a4ab39e067ff428141ffe",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__11_pack_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -354,8 +403,8 @@
    "parts": [
     {
      "name": "reduced2__12_cut_csplib.tar.zst",
-     "size": 5309,
-     "sha256": "eb824e97ba9374f7404cc5822bdd9eb0a8814a5fe604962cea1e72d42babec79",
+     "size": 5327,
+     "sha256": "e924602807f82f1f93c3efe4b5da31b261612f12bef3399b8d9543762567c481",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__12_cut_csplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -369,8 +418,8 @@
    "parts": [
     {
      "name": "reduced2__12_cut_orlib.tar.zst",
-     "size": 462273,
-     "sha256": "b952bfc92d54da207d5b90530c24ad2491298957ad477d71f42873a5bfea4b55",
+     "size": 463561,
+     "sha256": "d99d7debaa311dfc7e2343e3a6bc3b102fa6dfecf3aa6170767e51ca91142978",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__12_cut_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -384,8 +433,8 @@
    "parts": [
     {
      "name": "reduced2__13_kp_orlib.tar.zst",
-     "size": 2273966,
-     "sha256": "9a984ad8763156610f54fc813ffc09813a1d9b77731ac98f4265fda57bc7c0f1",
+     "size": 2274683,
+     "sha256": "b20c4e46f953f550ce57daa0567d42405545eb232d637c28ce47b4a409212b60",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__13_kp_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -399,8 +448,8 @@
    "parts": [
     {
      "name": "reduced2__13_kp_pisinger.tar.zst",
-     "size": 248974,
-     "sha256": "e76105280895bc7ff33dea6b87057fcb7c9bd75916b95d769cedef52a9b53ae2",
+     "size": 250670,
+     "sha256": "5cdbbdcf71df793a9399188da94add8322a349c2fa02d1f4915a91dfb0676b5f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__13_kp_pisinger.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -414,8 +463,8 @@
    "parts": [
     {
      "name": "reduced2__14_nest_esicup.tar.zst",
-     "size": 460009,
-     "sha256": "261313fa0868979dcabb01643f3e594885c2da20b3822e12b44d399f17559928",
+     "size": 461035,
+     "sha256": "a3571bf6418920cc94e86acf320795985b1a61e65c849040a872458dbab49b5c",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__14_nest_esicup.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -428,51 +477,149 @@
    "bytes": 1780018367,
    "parts": [
     {
-     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001",
-     "size": 268435456,
-     "sha256": "99b9ee0e21ab40fdcbcdcd23cff053b522268389aae16393e5eb0f2e6bb75388",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001",
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s01",
+     "size": 33554432,
+     "sha256": "d24030a04b49e2c77e1cd188301b38f1ff7e326a6ce53fd06b1e625286ac7759",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s01",
      "tag": "v2026.12.31"
     },
     {
-     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002",
-     "size": 268435456,
-     "sha256": "52a57422fc717b852e3f8cadd300e934dc0558a54db1071ef1a5d7a05dc3f55e",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002",
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s02",
+     "size": 33554432,
+     "sha256": "06a6f472add39a2ab98dbbaa0eb3c79f6231eee2ebda12427c189060846d6bf5",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s03",
+     "size": 33554432,
+     "sha256": "9033fef9606af26b3de55bc0cd3dd251dc6a3187e58eddf502008afc9ba81e12",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s04",
+     "size": 33554432,
+     "sha256": "e579a6988183a0fb9986eee181d2b56ae15d4f8b589db3674de365c4737ffe90",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s05",
+     "size": 33554432,
+     "sha256": "1a7b4346d85896f5a9c44e687266ec69ea0dded6c5930a60173363446f457bb1",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s06",
+     "size": 33554432,
+     "sha256": "82f885a0d82d94c96c746358d1d31752bfb29c51dda3840f0fee0be6f5f2e9b8",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s07",
+     "size": 33554432,
+     "sha256": "7ed063b786de071026de6489d13c9dbeeef27fabf1093498c78d72c00fa59f0d",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.001.s08",
+     "size": 33554432,
+     "sha256": "9d7cad9cf6f5eac5cd621c7f7e3fa388795783b87658e4ee2ec84b11db7ad8e0",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.001.s08",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s01",
+     "size": 33554432,
+     "sha256": "29519947f28eb2e864293aa526c85c62ea757269a591c7c0d5dded42745ffeb0",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s02",
+     "size": 33554432,
+     "sha256": "3ebf471f083fce3bf77e9390c6ee21b08de87b279db9eb7bb897cbbcb6c12e4d",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s03",
+     "size": 33554432,
+     "sha256": "0de847f69af2cd3410e49ceee66306cf98c6d3e397d32402cc9e3e5863fc5472",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s04",
+     "size": 33554432,
+     "sha256": "d79587309d05c6a51fef3e6d2350ff669691deacc913fcc6f8f5fb4e29d25bd1",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s05",
+     "size": 33554432,
+     "sha256": "0dd7628df2a588148321055d409c8717535394e47ed110b1695b8fb65e905388",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s06",
+     "size": 33554432,
+     "sha256": "7b678f65e409022db82f4ff7cc61f9faa077fbfadbb55a423655f43a8217bfa5",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s07",
+     "size": 33554432,
+     "sha256": "dbc9f421d030e9daa62541c740fc00f744c6085d5414acd41b3a4d4604032aa7",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__15_fl_frontierco_cflp.tar.zst.002.s08",
+     "size": 33554432,
+     "sha256": "90183c004c1752df1cd3c15ea484acf6e20ccfc8dab69fd83d64cef108e152fa",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.002.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__15_fl_frontierco_cflp.tar.zst.003.s01",
      "size": 33554432,
-     "sha256": "cf061eb59ba139a4b9588f3fe2d1fff1f3fa21abf75bafd1f155f60ad4a312f3",
+     "sha256": "e4c6fbbd6919a299476c67b1baaabd4e745efc8e5b9611535a5b2d4786613543",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.003.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__15_fl_frontierco_cflp.tar.zst.003.s02",
      "size": 33554432,
-     "sha256": "85cb89ea73304037c68e0e9081da5de4612f318dde285f7a933e5fcf0e7cae3a",
+     "sha256": "dec95842ec756f3186f0338e834b52832f90ae0ba94c54ca64ad160b98a76edf",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.003.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__15_fl_frontierco_cflp.tar.zst.003.s03",
      "size": 33554432,
-     "sha256": "12098ddf4605a2f4ffc6fa6a5299f0ceae51cad7b06af7dd5f00a2b074340758",
+     "sha256": "f6b84fedc3164cd6238175c51bd9336bbe0a1c80c62890ac22a26cf2d149ff49",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.003.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__15_fl_frontierco_cflp.tar.zst.003.s04",
      "size": 33554432,
-     "sha256": "6972006f9c9058f120f67418cae043027f891f6a3af86fdc990d113259754a64",
+     "sha256": "3096ab5afe5e444bfe6d7055fb9156d11da2971a10bb19e664955d61914118d6",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.003.s04",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__15_fl_frontierco_cflp.tar.zst.003.s05",
-     "size": 16835545,
-     "sha256": "a404b9a2d479dc06711fc5f895efd1ac06c992e909b78e861788cbbabdef8d3c",
+     "size": 16835784,
+     "sha256": "c18ed55eb9844a45268199f08b50a538852a29206c533cd7d2f2c5511a499e30",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_frontierco_cflp.tar.zst.003.s05",
      "tag": "v2026.12.31"
     }
@@ -482,12 +629,12 @@
    "id": "reduced2__15_fl_orlib",
    "dataset": "benchmark_datasets_reduced2/15_fl_orlib",
    "files": 50,
-   "bytes": 15268302,
+   "bytes": 15268300,
    "parts": [
     {
      "name": "reduced2__15_fl_orlib.tar.zst",
-     "size": 2293598,
-     "sha256": "978d07fd1cbf8381f6dbcdabc967b49d65262ae8493b3d4f3ab1217ed91a8dba",
+     "size": 2293591,
+     "sha256": "d29cb542b90b338e1c4b700214d6f080f50157e67dbdf20be718476ba37cb6d2",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__15_fl_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -501,8 +648,8 @@
    "parts": [
     {
      "name": "reduced2__16_pmed_frontierco_cpmp.tar.zst",
-     "size": 9073939,
-     "sha256": "9a08aaeff8d2b35a50b6c4b2e7494b032486a936f59f7046282e37162b8eadef",
+     "size": 9074057,
+     "sha256": "bcd76a8517e9d7da757b1a3f9596b2329ce952ed27a4385f1cf2754060425622",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__16_pmed_frontierco_cpmp.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -512,12 +659,12 @@
    "id": "reduced2__16_pmed_orlib",
    "dataset": "benchmark_datasets_reduced2/16_pmed_orlib",
    "files": 41,
-   "bytes": 2745033,
+   "bytes": 2745032,
    "parts": [
     {
      "name": "reduced2__16_pmed_orlib.tar.zst",
-     "size": 881477,
-     "sha256": "05db286093d063fd153e66e934e0fec040acd0395f2507104aaa493f6efde8be",
+     "size": 881543,
+     "sha256": "7004d8ded1c716b727e4423286d699131224bcc2ec28a6ec96f5f6bfe39258a4",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__16_pmed_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -532,7 +679,7 @@
     {
      "name": "reduced2__17_hub_cab.tar.zst",
      "size": 5886,
-     "sha256": "930eb09bfe38ea0fb13b3bb455ab2b9f143cfee798d33bd898eeeebf1e3bf498",
+     "sha256": "655f2233a97db32fff7cb6badf78067d60786dbf937e9c001ddfac76a99fbf42",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__17_hub_cab.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -546,8 +693,8 @@
    "parts": [
     {
      "name": "reduced2__17_hub_orlib.tar.zst",
-     "size": 82699,
-     "sha256": "64ac337d2bc502ddbfbbfb8a6ca2393e094edb32f1e9449f2cd46a545ca6db68",
+     "size": 82701,
+     "sha256": "906d37a0eb714af1c95a35391a9df9c2218189e6fed5e4ca1091936d0b6e4828",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__17_hub_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -557,12 +704,12 @@
    "id": "reduced2__19_lap_orlib",
    "dataset": "benchmark_datasets_reduced2/19_lap_orlib",
    "files": 13,
-   "bytes": 11727412,
+   "bytes": 11727413,
    "parts": [
     {
      "name": "reduced2__19_lap_orlib.tar.zst",
-     "size": 3820897,
-     "sha256": "d45be0810495be299ad34fd224e0db1c792b5263f42ed754c3a6ba93c514b8df",
+     "size": 3820912,
+     "sha256": "a78035635fc4ec05ea3824fe078e0b1ad0d3977a59fd3a16e460a3e1bae6853f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__19_lap_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -576,8 +723,8 @@
    "parts": [
     {
      "name": "reduced2__20_qap_qaplib.tar.zst",
-     "size": 453121,
-     "sha256": "869864db7b1127a7b9424a5f5eaa1c8e4a5f9bc08764a832bd26ef6faedaa44e",
+     "size": 453147,
+     "sha256": "ef038aa680d2a968c20bdb40fd739ba079070491608e92c1692a051dbf69a656",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__20_qap_qaplib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -591,8 +738,8 @@
    "parts": [
     {
      "name": "reduced2__21_gap_orlib.tar.zst",
-     "size": 126815,
-     "sha256": "5f97db0b0002f096a33168dd8eb18a9ad31965618ec3205e5dcd100bde472d44",
+     "size": 126910,
+     "sha256": "65c8eff5e646beaeef7c01325ce438d516edfc82d9bb614d574d8f0f19608573",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__21_gap_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -605,72 +752,219 @@
    "bytes": 2671360430,
    "parts": [
     {
-     "name": "reduced2__22_mds_frontierco.tar.zst.001",
-     "size": 268435456,
-     "sha256": "332ef38569941b342ad8de774961b6ab10a8e3be6a993c9937e217927b63b1ea",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001",
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s01",
+     "size": 33554432,
+     "sha256": "0bd946fd9ee7df894ec29c268eac5747c3d0d3f11e51e1b180b01bbba801bdd2",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s01",
      "tag": "v2026.12.31"
     },
     {
-     "name": "reduced2__22_mds_frontierco.tar.zst.002",
-     "size": 268435456,
-     "sha256": "010a0fe3aeba604b34842370fd08cd2d0dbbb13b7686f7ffe0943af53b08dab6",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002",
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s02",
+     "size": 33554432,
+     "sha256": "3a650c7e8938ce2d0f9b1b7934a7d352552581ddbac798ced1fbf8225bf16401",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s02",
      "tag": "v2026.12.31"
     },
     {
-     "name": "reduced2__22_mds_frontierco.tar.zst.003",
-     "size": 268435456,
-     "sha256": "966ca8cbe8c0b9854b66c1573f306123f4829e1f2c59c23b45059d47baaabf28",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003",
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s03",
+     "size": 33554432,
+     "sha256": "919df09da795cacc985b311c5aa5afd789886f49f29ae94675c3289a8a7ca8db",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s04",
+     "size": 33554432,
+     "sha256": "505919d368cf49726859e76a081b43cef770522b61889d28aafdf61a32984ff5",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s05",
+     "size": 33554432,
+     "sha256": "e7acb2549dceca45f56b845c029ebd2e7a6e43efb0f9554dc050444a79e0978f",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s06",
+     "size": 33554432,
+     "sha256": "0b52be17ef507feb2959793c87ff12ac3a86eeadb7029e18a3ed2c7eb63c2314",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s07",
+     "size": 33554432,
+     "sha256": "624f884fa56a3acc4d27d1c797e2b63345795d46cc71126ab27be2ea4ce54313",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.001.s08",
+     "size": 33554432,
+     "sha256": "a57434f453fd4b5e7b5b6620cf9e14baca66c82f94aff62c68d23d93825ee7e9",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.001.s08",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s01",
+     "size": 33554432,
+     "sha256": "7f0eb1e0804a448df0f4e08435f20e617f2d1bf0e4a76cdf6980f7f7979bfef2",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s02",
+     "size": 33554432,
+     "sha256": "a8c0bb9dd02934243548d098bcc60699f44dd0abd2a699fc178e0510c52d2f2d",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s03",
+     "size": 33554432,
+     "sha256": "c3a563574d906623c2a9650f2833ae1f703930e6a7bdc3025528a5b7db851aef",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s04",
+     "size": 33554432,
+     "sha256": "c19b95bb546dc250f9e05f33e0e57498aa0098ca8b5082b0089707d60c377567",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s05",
+     "size": 33554432,
+     "sha256": "c30e0827acf4f0347781e3b0acc422a6fee2d95c113de35888cbeac07a1e5ae3",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s06",
+     "size": 33554432,
+     "sha256": "eb25317d570ac5f2d240b1ed688c3a86cbd6eafefe4f0e7c2b63552aaa182428",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s07",
+     "size": 33554432,
+     "sha256": "7586d628e5463dca67ce90d13882e2ab4e7a1b5865045dc1399e475893a15314",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.002.s08",
+     "size": 33554432,
+     "sha256": "35550db218d17f77fd893af7ba2b92ee38cc733b030e1797fb3eacd8e4b71dbb",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.002.s08",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s01",
+     "size": 33554432,
+     "sha256": "0b0522a292d376d9b70f42ab7ec62547136f3e8e90cffbe535deccbb2f876bcb",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s02",
+     "size": 33554432,
+     "sha256": "9937a503fd3a027cf8f53fb567a139ae867f3e7b925ba2b6ab21669ab58d18cc",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s03",
+     "size": 33554432,
+     "sha256": "267148a499424694da77edaf090bce9e835c7292485270898497e4305059306d",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s04",
+     "size": 33554432,
+     "sha256": "a95b42265e79f9b9b0711c79117ffabd84fa4ce770ee1d94e8cc369b7d9d262b",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s05",
+     "size": 33554432,
+     "sha256": "e9565a72b3dbd61cc64439d4d5817d80761bc49ea0916499d7ef056e40b9078e",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s06",
+     "size": 33554432,
+     "sha256": "21546b110b25eb9045d1e3875345f3d4e0d457b57fc14ef3b150a18c576f5ca0",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s07",
+     "size": 33554432,
+     "sha256": "c8a56558a00d80d841e43363521d274af609759518a1ca0571a5b928bbc8afbb",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__22_mds_frontierco.tar.zst.003.s08",
+     "size": 33554432,
+     "sha256": "431896765477c462c8cf56dad04e9a679ef5b56caa57e0b29b7640b8b18f3410",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.003.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s01",
      "size": 33554432,
-     "sha256": "84e02160e28f212421e1a267f06967f122e5ba6d83bc63d7db1948b5248587d4",
+     "sha256": "9d3a12cbe6252ed650347bc3df4385b46db411db2506b4d703aa1c93f119c744",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s02",
      "size": 33554432,
-     "sha256": "0479ea6c0b4c79d8139af1ae708c0c4d8a066f51073597321da58adc6e1d8d34",
+     "sha256": "aa2ae43865bf6293b9d5c475251424b51982957bc1c066a13bc17274b91d3bd4",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s03",
      "size": 33554432,
-     "sha256": "2cfe192977d8137d166b31456eaebcc21f502d6c706c12671b78eaf4629b1272",
+     "sha256": "29c671737241dba70aaad1adb4abf934ac97eb21365f4ee7ff7bc8e0c04b581f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s04",
      "size": 33554432,
-     "sha256": "89d90c20c452d5f6383b0dd1cd35e1cb9282be68fe831a2e31f29d52f62c2954",
+     "sha256": "1f0e093cf71c674c9993f0ef13bdc11d337dbb5227682ba0daa40128e2f03424",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s04",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s05",
      "size": 33554432,
-     "sha256": "95d0ed121de1010d839c12781977451487b4bf9d862e8bb218f7bf97eef12fd5",
+     "sha256": "11d10cfeb9f89443faa66bd08fff49ece2ca77b38dc558eb1d0457a035dd02f0",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s05",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s06",
      "size": 33554432,
-     "sha256": "b07b8609a3ed5575419d9079e055d54d6daa461794219ae654e04d1f850475bc",
+     "sha256": "19e41f847cde426c4349466a84e9bb445a4f332c671c0e02958e8a04ce4bff72",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s06",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__22_mds_frontierco.tar.zst.004.s07",
-     "size": 29913076,
-     "sha256": "fbdb70e2b0bdfa22a27bc13e6fceebe7c1044779ba7598f224ab24ca391a9f1a",
+     "size": 29913331,
+     "sha256": "5246d8d13def36959493cec5fbe3dbbba35aef351a40990d6de2fec5c8e95b7c",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mds_frontierco.tar.zst.004.s07",
      "tag": "v2026.12.31"
     }
@@ -684,8 +978,8 @@
    "parts": [
     {
      "name": "reduced2__22_mis_bhoslib.tar.zst",
-     "size": 7660009,
-     "sha256": "15657b868e2baa341833c38e52747c75bfc6c42d13cd72eae7b2c2365390425d",
+     "size": 7660054,
+     "sha256": "38957fa712b20027f1712017083fc0827b4778c36dfdc6589fdaa21a7d657ce4",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mis_bhoslib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -699,8 +993,8 @@
    "parts": [
     {
      "name": "reduced2__22_mis_dimacs.tar.zst",
-     "size": 32725384,
-     "sha256": "36828798b91d992995abcf9e3b528ee0fc6396682f21ccf6d3afd98eb2437b3b",
+     "size": 32725439,
+     "sha256": "ed05e33e93f1a538cec9739042e0e602cc56df1d47d535b26d90a8827b9f354a",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__22_mis_dimacs.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -714,8 +1008,8 @@
    "parts": [
     {
      "name": "reduced2__23_cut_bigmaq.tar.zst",
-     "size": 6763706,
-     "sha256": "f6ab3431e0db233aa3778b7f36f4702320de3189f2badf490769cda2710e8e63",
+     "size": 6764197,
+     "sha256": "2338ee713010db7320ac696740de886c1b81d3b9596d593a14f5b59bea224e15",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__23_cut_bigmaq.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -729,8 +1023,8 @@
    "parts": [
     {
      "name": "reduced2__23_cut_gset.tar.zst",
-     "size": 3449755,
-     "sha256": "3af6cd284a26c4d8dcd36fe7db0400eec3c2b74f8aceb12cfe4d17f5abc04a59",
+     "size": 3449841,
+     "sha256": "2e172d05329a8e640f7c2c384a642757f31c4e6646ab3fa3ecfed4cbda22f8ab",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__23_cut_gset.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -744,8 +1038,8 @@
    "parts": [
     {
      "name": "reduced2__24_col_color02.tar.zst",
-     "size": 7112657,
-     "sha256": "aeedbf5e552e6d913487e793ff82df54a1aec1204285951b358cb76626e825ad",
+     "size": 7112714,
+     "sha256": "b11f0fca66be0cdfb603e138ea64615fb1fcfff31e4340747f73799857e31c12",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__24_col_color02.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -759,8 +1053,8 @@
    "parts": [
     {
      "name": "reduced2__24_col_dimacs.tar.zst",
-     "size": 16119678,
-     "sha256": "0978cd18642ea2f4a5504be5d6a17844b8ebe1e0c57952ef6b6fcb7c885430b1",
+     "size": 16119778,
+     "sha256": "1615ce209b0055e43586e7ae385283e1f3cb7193b20b4f39dc458e54c62fb610",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__24_col_dimacs.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -775,14 +1069,14 @@
     {
      "name": "reduced2__25_stp_frontierco.tar.zst.s01",
      "size": 33554432,
-     "sha256": "deadbdfa611137fdb3a5062ccefa3fe143c0242aeb7932ae582b9bd4a4c8cea9",
+     "sha256": "e246b7b1f816b8a482b3a058d8d2efb695131254d8e8133dc9846501abacab4f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__25_stp_frontierco.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__25_stp_frontierco.tar.zst.s02",
-     "size": 29287760,
-     "sha256": "2eb350b26fd8640c28c78e33b6a55aa30b0a83f1ab8f4f11108e301de496a43a",
+     "size": 29287823,
+     "sha256": "645e13a3b924f452d1a9bc97d44fdff29265a4ba0a35a4582e439a1b39450511",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__25_stp_frontierco.tar.zst.s02",
      "tag": "v2026.12.31"
     }
@@ -792,26 +1086,26 @@
    "id": "reduced2__25_stp_steinlib",
    "dataset": "benchmark_datasets_reduced2/25_stp_steinlib",
    "files": 506,
-   "bytes": 250920247,
+   "bytes": 250920231,
    "parts": [
     {
      "name": "reduced2__25_stp_steinlib.tar.zst.s01",
      "size": 33554432,
-     "sha256": "c7dc8aa65d50cda88954d0b8d93843ec6e176aef9eb0bbcd190273951f0acbc2",
+     "sha256": "10bfc00cb1f6fe6e4b4772f1b00a4b52795ba00f14ed8b37778010a3c2d4e4a8",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__25_stp_steinlib.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__25_stp_steinlib.tar.zst.s02",
      "size": 33554432,
-     "sha256": "c04a060b49ae198cecfd8dd5fc0d9772ccaa2ed64a0b359ba40df8ffa566a0fc",
+     "sha256": "47f4b360e9c45b9504f42d30f680035d556fd738f9dd1d588ffb3279953b8779",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__25_stp_steinlib.tar.zst.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__25_stp_steinlib.tar.zst.s03",
-     "size": 21728503,
-     "sha256": "ab40b2a2176808bc52eb2333402001d8e8f7ce1772183269fcaf8615aebc47f1",
+     "size": 21728896,
+     "sha256": "188a1a850def0987e918a3d016ed86337ea11aa1256b9a6d43fa394ca23a67ee",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__25_stp_steinlib.tar.zst.s03",
      "tag": "v2026.12.31"
     }
@@ -821,33 +1115,33 @@
    "id": "reduced2__26_net_dimacs",
    "dataset": "benchmark_datasets_reduced2/26_net_dimacs",
    "files": 589,
-   "bytes": 450962122,
+   "bytes": 450962120,
    "parts": [
     {
      "name": "reduced2__26_net_dimacs.tar.zst.s01",
      "size": 33554432,
-     "sha256": "d9d8bda701a840f782782a3a65b03c41a82611ad9c89a7ac1c8eb80f8f11bc40",
+     "sha256": "a35e7d348fa0e0355f745af8d5432497e869d9e2eb368cb067081ce104b771a5",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__26_net_dimacs.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__26_net_dimacs.tar.zst.s02",
      "size": 33554432,
-     "sha256": "1a56be3d604693e9dad2dd9f47e5b65ffcd62658934eb9c95090a87a229214e1",
+     "sha256": "2838eba456838a5a049fa9bf71dc013473ac78599f7aea6f591992ff42d7c874",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__26_net_dimacs.tar.zst.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__26_net_dimacs.tar.zst.s03",
      "size": 33554432,
-     "sha256": "13af754dda940cb694c066fb241041f535d733a2287b9ee1c04092cb546a367b",
+     "sha256": "e54f20f16d3c33f087c32cbd0b3ded68f4426fc042129e36c5c02eb87c4e1a01",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__26_net_dimacs.tar.zst.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__26_net_dimacs.tar.zst.s04",
-     "size": 33470048,
-     "sha256": "91078a51b5d0dd7955fad2328d433343b35462269ceffeea7f2fb7c7453942ed",
+     "size": 33471474,
+     "sha256": "fe1d69de9451b1f6e52040b1b55f1f304291f96008535cc171fc98cdcaa2bc01",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__26_net_dimacs.tar.zst.s04",
      "tag": "v2026.12.31"
     }
@@ -861,8 +1155,8 @@
    "parts": [
     {
      "name": "reduced2__26_net_sndlib.tar.zst",
-     "size": 971959,
-     "sha256": "ffcf323a934aba32c565e0f2ca482165552bf96ee58bc4f155c7a3d70c1e07e4",
+     "size": 971971,
+     "sha256": "8483991181fb9c958aeb5a0c69e3ee0812b4aab64e6ca3ee56d32c5b109c9d68",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__26_net_sndlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -877,14 +1171,14 @@
     {
      "name": "reduced2__27_scp_orlib.tar.zst.s01",
      "size": 33554432,
-     "sha256": "32bcbd4b6d183e78b126930052a51a231693e26c59a663bf8dc2b39b568c55f7",
+     "sha256": "f85c849b34e86ec2aeec7e66053bc0e71ef8e60e66c7cecd889f163b35af4a61",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__27_scp_orlib.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__27_scp_orlib.tar.zst.s02",
-     "size": 1290448,
-     "sha256": "9620adef1b36f4841777e5610f119c60872cfe8f3c6f9347964e6cbfebf9cdec",
+     "size": 1290477,
+     "sha256": "2b032568dcaf901df0e4b1d484e09bc3b16af6c15827450d4cf90e933d5eddb2",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__27_scp_orlib.tar.zst.s02",
      "tag": "v2026.12.31"
     }
@@ -898,8 +1192,8 @@
    "parts": [
     {
      "name": "reduced2__28_spp_orlib.tar.zst",
-     "size": 17293553,
-     "sha256": "7584bf206d71e4c397f71dcfdee9d5d66b6236d35d9dcdf521e002188d227245",
+     "size": 17293601,
+     "sha256": "3a571f1e5be798aa1b043990bbba00e4ff09cd41064324548b7634fd6e8d1e92",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__28_spp_orlib.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -914,189 +1208,238 @@
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s01",
      "size": 33554432,
-     "sha256": "9e9e18663fef2d9e2c8927540ef1624b1a1561b0fa09339efe6bd1bc246e5046",
+     "sha256": "cad36bf7b735d4fc44434db4fe971775eccdc79b4a280122731ea7ffecbcd632",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s02",
      "size": 33554432,
-     "sha256": "46c8a513185564e2367255914775bf0c2f38919fe167717ca11f3d7ec7b2045a",
+     "sha256": "8f0ae3a698797c2ed2286f4fa7cdc7d0a70ba12f25d5f9b6617c9e6ce3ac5f3f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s03",
      "size": 33554432,
-     "sha256": "a284aa2e0874821e7373006e740e517342087e076f75c7ed52019321c7bcd711",
+     "sha256": "d0e4fb027d81c2fd7b1fbcdc2e90e6fc46a971d4eedc7a8b1db2374c19ec0721",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s04",
      "size": 33554432,
-     "sha256": "21604fc6c3e7db6a4a9dd6e85485a9805de2c6d9db9f318c466736d085203545",
+     "sha256": "855b75319f3178553fa50a1fa68293c4fcb82f3ca21b58881b753fec0d664434",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s04",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s05",
      "size": 33554432,
-     "sha256": "e3d2df39e925aff9e46823a5e06d5e66776e95684f33004e173c18598fb36876",
+     "sha256": "edf343725121faa386d7d2e618762f215fa048eb6045f4ee248aa12231c099a0",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s05",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s06",
      "size": 33554432,
-     "sha256": "cad4099da21f42618e00672bc97d99f7120a0d04ab9d227f928c75946548c09d",
+     "sha256": "0c5876b0c3673c292d9a01955dcbcdd3a1642bae14c3bfb7bac666a8805bff2b",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s06",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s07",
      "size": 33554432,
-     "sha256": "b740be3114b02585d9abb18849a536dfd274cee7cc0e332a715873f9c119801c",
+     "sha256": "d21c8a97963268494ef96fb72c1e079501dfb05a6f065af5195e7d1d90691eb9",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s07",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.001.s08",
      "size": 33554432,
-     "sha256": "bedef3707c7b81ac5db9f9ec3dfd0a48360ea1b6e5a3f1509db05a5211ad2a4c",
+     "sha256": "473637cb8510a78679af0a4e37e288a411a1bc2fd3c4aefb309078a5421d0e6a",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.001.s08",
      "tag": "v2026.12.31"
     },
     {
-     "name": "reduced2__30_milp_miplib2017.tar.zst.002",
-     "size": 268435456,
-     "sha256": "45a0eca414f594efddb51c2a286e1e7ac40ee177f55d7bc73c4d8d36589dbb0d",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002",
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s01",
+     "size": 33554432,
+     "sha256": "4fb880946b8501a3fff3a2a1511655831210cb8d7eaa79c0227bc4d38cd7188b",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s02",
+     "size": 33554432,
+     "sha256": "b6330ab7fb1412483ac9d4435f5a66d731d2247627761970d10f73e4334d9b7d",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s03",
+     "size": 33554432,
+     "sha256": "331ce36e9b02fb29b8244a5905d768b4e54bdef52f4be35a89363516388b1ef4",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s04",
+     "size": 33554432,
+     "sha256": "6cd8804be6651f760ea6a421e6f966770f265937040909d95420b1f79c48b2dd",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s05",
+     "size": 33554432,
+     "sha256": "51a28b8fd9f69d2d8b060c91821d6c261e93a0e6611d4481367f6fed5e601085",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s06",
+     "size": 33554432,
+     "sha256": "1d036e30645ef6877ba68a1c34ebdd66413a0a5790fab18405e3b1e64520ddfe",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s07",
+     "size": 33554432,
+     "sha256": "eda1d164cdaeb9d618e6716c4b19fb0884a6bcdf76c7f50660ff76fe5c265f1a",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__30_milp_miplib2017.tar.zst.002.s08",
+     "size": 33554432,
+     "sha256": "dc7d3d995690b5d1987495ebf95317e86b0ccb8b60d694a65b2cf948cdd096bd",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.002.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s01",
      "size": 33554432,
-     "sha256": "6b68509eb125aebe046053d2afdf179676376e9ec8650ff1c4b334b60af5cc14",
+     "sha256": "8cafcd1343b6e4c69193009d0cf7e54dde6f280a1a9f38f6fc7334d8bc0d104f",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s02",
      "size": 33554432,
-     "sha256": "329a52a1d13ec0164e26bcba58bd3a9f74217db82cbbe4372e7b40fffd5f9a47",
+     "sha256": "b17d879c25179fc02c9d0498b0bb8db74374ed0256f2ff9df023877f7f35d377",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s03",
      "size": 33554432,
-     "sha256": "0f5da48e9c5c7f1fa9265caa9f39c62565e5b2f6d911d759ae49dbf48c5f5895",
+     "sha256": "328dfef3ad2227f0910104dd80f8f67aa9d2eada2d38f8fbd507c70cb8d42b43",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s04",
      "size": 33554432,
-     "sha256": "54f025d318b1d823b8a87b9589dc755fc4eca4826cd79bbb25964054c07329c0",
+     "sha256": "7cb551c6903cc27e7313f5c2bcc8a9d493da2d3b094cc56d5b29fd7e84fe1ca8",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s04",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s05",
      "size": 33554432,
-     "sha256": "9f6777dd2615b3559250dc91333112bda8fabbad1fe0843f85a3424be2529134",
+     "sha256": "d11b5071ce16686a58429172f840b260eb4a7879b5acf542451aeeefece0149c",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s05",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s06",
      "size": 33554432,
-     "sha256": "a3ffad5e20a1b5da8b235ada0291bdd7ce6e05730e8ef4d9d1581c82cf4c2d38",
+     "sha256": "3677f998dc1366d7550e15a2fc027e20eb58a300ea6a76516901e2694472dd4a",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s06",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s07",
      "size": 33554432,
-     "sha256": "1c697d06085dbd6b96dcc23a676dc7c86a617ec5be7a1a9a9c94e35685e8ac65",
+     "sha256": "f79c1525aab7144247ac7e8b7d83f55d7f16cc1e4c21f4d28b1c1b1da0a29641",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s07",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.003.s08",
      "size": 33554432,
-     "sha256": "b73c911c0ff68960823fb8f17f08570f5967983b02b7387a67b453d600b5d057",
+     "sha256": "e0fdc920c062449fad3b8dd69d8099805d612e0a6399fd51298cbe2e0ebdffe5",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.003.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s01",
      "size": 33554432,
-     "sha256": "43ba22247a6b0e9382bb5bc1309d700ba4412bc240e1ccb58b704268e958e435",
+     "sha256": "8c8f633e69299d66ed8e6b651ca7b3644a4b8f6e22d5d9f0fae5714bc275572c",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s02",
      "size": 33554432,
-     "sha256": "6c1764e7980cdb06f1ef72bb5d468efbddcdb8b577c591e4a71a6f043e7e41fc",
+     "sha256": "e867616563b40030506f20fe6aec55cc31b11903a132b77bd137353d6b5249fa",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s03",
      "size": 33554432,
-     "sha256": "75cf4237c509c2926c3924836aa2c998ec4841c980fcb7a8e887d18ddcf6cafc",
+     "sha256": "ce8ec103d5aa037edc7b83202a487d217c9c223870cb5328ed50d54c03c53c63",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s04",
      "size": 33554432,
-     "sha256": "916a4815b10ddefd61e5b0faa9052cd6f8a2272d912a5ad59eb40f6134371723",
+     "sha256": "4d8dff68d67b5377bc5c9798ea0e569143d3bdeecd1cd970d01d177bce1fa98d",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s04",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s05",
      "size": 33554432,
-     "sha256": "3517c866aa6de64fbd97c00b4898769b391280cfaa1fbfe9a1a3e3b32fcded8a",
+     "sha256": "d1c9a113a104b8b140e0a1ebc2088506fee13b608544f70d43085aacd9289d16",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s05",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s06",
      "size": 33554432,
-     "sha256": "f279f0e9cb9cd94ea6f685878eba034004ed505eacecc0e858ee7f458ded643b",
+     "sha256": "aa01297fca622d4f28f7b454997cad2701b096b6496fba15ff962eb05c60f3ed",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s06",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s07",
      "size": 33554432,
-     "sha256": "96950e1ca164029ccd53d7eb6bad6fcf51ebd905822ce9f2d012bd39432101a6",
+     "sha256": "15dd7ec673975198e5cfdbc8dfe4e2e200e5740ebed07dfbc716c670930a5921",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s07",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.004.s08",
      "size": 33554432,
-     "sha256": "8ba38d290368db7c77631d25a66d975c011b9cbd50273ad5ba26fa034ed24b67",
+     "sha256": "4fdc77ed1887e09080fa6c7548b0b72961042e9321f85e110646fb46113c96d1",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.004.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.005.s01",
      "size": 33554432,
-     "sha256": "b9eac95561fd618dfa92647f1d8ad2161a118e1f77ece1289a17a6859ee1d7a7",
+     "sha256": "729ad15c9449f480ca9aeab2152440153f9beec57316ae4043d894002dc381a8",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.005.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__30_milp_miplib2017.tar.zst.005.s02",
-     "size": 17121617,
-     "sha256": "b48adaeb4ff1c4361e15434bfa95830306c1321f852e0e07d05af0713f5ee183",
+     "size": 17121989,
+     "sha256": "31790730b039a94e1cddc0f440d74a4c2d0d221bcd622414f8e6c7ff57bcf8a1",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__30_milp_miplib2017.tar.zst.005.s02",
      "tag": "v2026.12.31"
     }
@@ -1110,8 +1453,8 @@
    "parts": [
     {
      "name": "reduced2__31_qp_miqp.tar.zst",
-     "size": 5611764,
-     "sha256": "469c9df240a8871ed7db59b7ef45567eabb420ff303bc6059f3ba09693a8e739",
+     "size": 5611778,
+     "sha256": "b722b0a0c3b8ff9f23df1aafd4160fefbd6408b632ee3cdf51769b30251e0c23",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__31_qp_miqp.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -1126,28 +1469,28 @@
     {
      "name": "reduced2__31_qp_qplib.tar.zst.s01",
      "size": 33554432,
-     "sha256": "db4faabe09186f2e3cf3ac3bc4e064a9499cb990073117ca2ecacc4b3b93a710",
+     "sha256": "13c8f3f19226a8158a3438827b44db2c7368832802d85aba547aa3fc44d470f1",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__31_qp_qplib.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__31_qp_qplib.tar.zst.s02",
      "size": 33554432,
-     "sha256": "e27416e86f257263baf826eb062d4bc01d479869012709b99f222ef79ccbd30a",
+     "sha256": "0503d38160a07924713288c765b70be290f23fe1a45271bc0767c13d1bc40850",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__31_qp_qplib.tar.zst.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__31_qp_qplib.tar.zst.s03",
      "size": 33554432,
-     "sha256": "4bcf593404f9deb347fa82c31cdf249a3cc52ac4a4c1d851b9b9f53bf1fc2176",
+     "sha256": "bee3c051836009fed2095e625968095bb0db2b7caa7db176c79a66dbfb286f00",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__31_qp_qplib.tar.zst.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__31_qp_qplib.tar.zst.s04",
-     "size": 5962892,
-     "sha256": "5a7aca8e1c1ba94249bbe77889a8780832fd706a8b728ce3bceb01b6a40876d4",
+     "size": 5964611,
+     "sha256": "df43131cb5fdd39a790fa788ac7eacff2d260926a16cf70103191d22aace00bd",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__31_qp_qplib.tar.zst.s04",
      "tag": "v2026.12.31"
     }
@@ -1162,28 +1505,28 @@
     {
      "name": "reduced2__32_nlp_cutest.tar.zst.s01",
      "size": 33554432,
-     "sha256": "cfbcaa7fa6d42d4850469f556fb4de884d220140abe1ab01784076a90407e86d",
+     "sha256": "dcc4b84130fbc0fdb1519eccc8c7a129c29a7f9aa487fac4b3d659a25a6c2b4b",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_cutest.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__32_nlp_cutest.tar.zst.s02",
      "size": 33554432,
-     "sha256": "62fd9911575ad802f6ce845c3ab1b0a991ab4da159c709c6f44eecbd4a35ecdd",
+     "sha256": "8a789fb9e5976a4ef57f110a684a78c596e1feeb7f234aaccea7c25c683af3f5",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_cutest.tar.zst.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__32_nlp_cutest.tar.zst.s03",
      "size": 33554432,
-     "sha256": "e4ed23124259b12e36c3d0207dd04bb4ffb82f90e2c6466efc8d27c2ed5628f8",
+     "sha256": "40900209b72149e45c188ca5102eb7d82bf560cfdcdab76076bcec4a3752c1fd",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_cutest.tar.zst.s03",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__32_nlp_cutest.tar.zst.s04",
-     "size": 27259825,
-     "sha256": "c698d3bf4dcf35c5467dc7b5ae37ec05db67a94f3c859c67def540dfc1412ec1",
+     "size": 27260416,
+     "sha256": "01ef3882433eb8093df3c7c9a8f803bf61b578b652f5e8ac338eef51bd9c77c1",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_cutest.tar.zst.s04",
      "tag": "v2026.12.31"
     }
@@ -1193,26 +1536,26 @@
    "id": "reduced2__32_nlp_minlplib",
    "dataset": "benchmark_datasets_reduced2/32_nlp_minlplib",
    "files": 521,
-   "bytes": 431267159,
+   "bytes": 431267146,
    "parts": [
     {
      "name": "reduced2__32_nlp_minlplib.tar.zst.s01",
      "size": 33554432,
-     "sha256": "199880837cddfbd18597eed586b50a0dbdfbc4e4f7c6a39f8b191fad31990863",
+     "sha256": "180b06213360d3c456979b944990880d56cfa3772f327a4710f6dfabb1ea419b",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_minlplib.tar.zst.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__32_nlp_minlplib.tar.zst.s02",
      "size": 33554432,
-     "sha256": "bd7216c81050e06d37d83bd3f63d426063b1d9c2d13e51be83685eb63411a022",
+     "sha256": "42f5617fd1174730d3bbeee4e54138cd4ab9efb04587e45e964a9e71f6e72fce",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_minlplib.tar.zst.s02",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__32_nlp_minlplib.tar.zst.s03",
-     "size": 717238,
-     "sha256": "048869e82274d7ae82a20b3d73f98dc91828b0e39fd5275f1253539527b88f4c",
+     "size": 718088,
+     "sha256": "2787c2e77b7829a45ee007a50b2718c0f374ec856f37ed07238bf4505aac6990",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__32_nlp_minlplib.tar.zst.s03",
      "tag": "v2026.12.31"
     }
@@ -1226,8 +1569,8 @@
    "parts": [
     {
      "name": "reduced2__aad_agenteos.tar.zst",
-     "size": 14703910,
-     "sha256": "5d25220ada152eb929d068e7aefe040962c0eddce289d6895815a7aaf5904453",
+     "size": 14703911,
+     "sha256": "29bf52eaebb3ab1e8fd3fabe5cf4c10e329b407983d93c6bde1b94f960db87ca",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agenteos.tar.zst",
      "tag": "v2026.12.31"
     }
@@ -1237,26 +1580,75 @@
    "id": "reduced2__aad_agentic_aad",
    "dataset": "benchmark_datasets_reduced2/aad_agentic_aad",
    "files": 312,
-   "bytes": 394426015,
+   "bytes": 394426012,
    "parts": [
     {
-     "name": "reduced2__aad_agentic_aad.tar.zst.001",
-     "size": 268435456,
-     "sha256": "2bee0ad79098c018265f5d8238ecb9a4d96125974a064b6c2c626e7aef49d0c3",
-     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001",
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s01",
+     "size": 33554432,
+     "sha256": "2a7cd2873d0babf503c3319b966eebd028e87564fec207d4e1785e674093e82c",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s01",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s02",
+     "size": 33554432,
+     "sha256": "22bef059802dd5b51d63b7465b7ccd48690eed7618f784d0b675c087bdf1cafd",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s02",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s03",
+     "size": 33554432,
+     "sha256": "b372146fb274511b912cc72b2ee76528a7a829c5c6acc032b40a34268b00355f",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s03",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s04",
+     "size": 33554432,
+     "sha256": "b8488c402ccd9787bc40386fbf35077048a3f2a69aaa754b321789891ecd32bd",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s04",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s05",
+     "size": 33554432,
+     "sha256": "d29f4583fb7582800701fc4937b242174f92d4d30a3b8964e8b943608a2e7040",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s05",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s06",
+     "size": 33554432,
+     "sha256": "7d897538f5f91565a38d23d375df2170466f1b2b492c178212765ec4f432990b",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s06",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s07",
+     "size": 33554432,
+     "sha256": "742fca72f183cdaee469b451f0da3620d5200876e7c9e97a7d61cd6d38f22807",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s07",
+     "tag": "v2026.12.31"
+    },
+    {
+     "name": "reduced2__aad_agentic_aad.tar.zst.001.s08",
+     "size": 33554432,
+     "sha256": "e7927b475d0896476294e391c1d2fc872044fcc074b7b48b7946fa5444f32dad",
+     "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.001.s08",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__aad_agentic_aad.tar.zst.002.s01",
      "size": 33554432,
-     "sha256": "d6343baa4973db768bff3fa80c0d27b6c2116f0888af97b3045d3fc23848c5bb",
+     "sha256": "6a86155d1e1a6897c597eded55de652f6cac9109aa12f2c92a928af9b091e846",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.002.s01",
      "tag": "v2026.12.31"
     },
     {
      "name": "reduced2__aad_agentic_aad.tar.zst.002.s02",
-     "size": 4517719,
-     "sha256": "19c5d31848303b50a3c55b6666e3640cd5c583d361e0236ecced0e3764271028",
+     "size": 4518204,
+     "sha256": "871be4afd82e168689058c9babc8726e581d7d16c42ce3987912490ff79a4a08",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__aad_agentic_aad.tar.zst.002.s02",
      "tag": "v2026.12.31"
     }
@@ -1266,12 +1658,12 @@
    "id": "reduced2__index",
    "dataset": "benchmark_datasets_reduced2",
    "files": 8,
-   "bytes": 2609074,
+   "bytes": 2609227,
    "parts": [
     {
      "name": "reduced2__index.tar.zst",
-     "size": 176845,
-     "sha256": "0fcea4dbfdc28e4940784e51bff89aef888cc0b3459a66150ff3b3156a820e22",
+     "size": 190465,
+     "sha256": "b749760d157f9a5e6376686b6aea8636fc39f12783f957989b9b9e5296316157",
      "url": "https://github.com/ddddwrrert/benchmark_datasets_reduced2/releases/download/v2026.12.31/reduced2__index.tar.zst",
      "tag": "v2026.12.31"
     }
